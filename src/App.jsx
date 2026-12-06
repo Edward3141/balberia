@@ -72,7 +72,7 @@ const DEFAULT_SHOP_CONFIG = {
   lunchHour: 13, // 01:00 PM bloqueado para almuerzo
   barberWhatsApp: '849-580-4709',
   botEnabled: true,
-  reminderMinutesBefore: 30
+  reminderMinutesBefore: 15
 };
 
 // Utilidades de fecha (Hoy y Mañana)
@@ -914,7 +914,7 @@ export default function App() {
                         ¡Tu turno quedó apartado!
                       </h2>
                       <p className="text-xs text-emerald-300">
-                        Te enviaremos un recordatorio antes de tu hora
+                        Tu cita quedó registrada. Conserva este comprobante para consultar tu turno.
                       </p>
                     </div>
                   </div>
