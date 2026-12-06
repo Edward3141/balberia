@@ -8,6 +8,7 @@ alter table public.shop_settings
 
 alter table public.shop_settings
   alter column reminder_minutes_before set default 15;
+update public.shop_settings set reminder_minutes_before = 15 where id = 1;
 
 create table if not exists public.whatsapp_reminder_logs (
   id bigint generated always as identity primary key,
