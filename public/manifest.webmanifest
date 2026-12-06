@@ -1,0 +1,11 @@
+{
+  "name": "Menol Barber Pro",
+  "short_name": "Menol Barber",
+  "description": "Agenda y gestión de El Menol Barber Shop",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "lang": "es",
+  "icons": []
+}
