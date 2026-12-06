@@ -1819,8 +1819,20 @@ export default function App() {
                   </button>
                 </form>}
 
+                <section className="rounded-2xl border border-emerald-500/30 bg-[#102019] p-4 space-y-3">
+                  <div className="flex items-center justify-between gap-3">
+                    <div>
+                      <p className="text-sm font-black text-white">Conecta WhatsApp Business</p>
+                      <p className="text-[11px] text-zinc-300">Configuración guiada desde Menol Barber Pro</p>
+                    </div>
+                    <span className="rounded-full border border-amber-400/40 bg-amber-400/10 px-2.5 py-1 text-[10px] font-bold text-amber-300">Pendiente de vincular</span>
+                  </div>
+                  <p className="text-xs leading-relaxed text-zinc-300">Vincula el número de la barbería en la plataforma oficial de Meta. Cuando se complete la verificación, la aplicación podrá enviar recordatorios de citas 15 minutos antes mediante una plantilla aprobada.</p>
+                  <a href="https://business.facebook.com/wa/manage" target="_blank" rel="noreferrer" className="block w-full rounded-xl bg-emerald-400 px-4 py-3 text-center text-xs font-black text-zinc-950">Abrir conexión oficial de WhatsApp</a>
+                  <p className="text-[10px] leading-relaxed text-zinc-400">Por seguridad, las credenciales se guardan en Supabase Edge Functions, nunca aquí en el navegador. El envío real permanece desactivado hasta terminar la conexión y aprobar la plantilla de Meta.</p>
+                </section>
                 <div className="rounded-xl border border-amber-500/30 bg-amber-500/5 p-3 text-xs text-amber-100">
-                  El chat de preguntas frecuentes de los clientes sí funciona dentro de la página. Este monitor conserva una simulación de avisos; no envía mensajes de WhatsApp ni recordatorios reales.
+                  El asistente de preguntas frecuentes funciona en la web. El monitor de abajo es una simulación de prueba; no representa mensajes enviados. Consulta docs/WHATSAPP_META_SETUP.md para completar el servicio real.
                 </div>
                 {/* Consola de prueba interna del Bot (solo visible para el barbero) */}
                 <div className="bg-[#0b141a] border border-zinc-800 rounded-2xl overflow-hidden flex flex-col h-[370px]">
