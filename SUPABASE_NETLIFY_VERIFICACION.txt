@@ -1,0 +1,50 @@
+VERIFICACION DE CONEXION: EL MENOL BARBER SHOP
+
+PROYECTO SUPABASE EXACTO
+Nombre: el-menol-barber-shop
+Project ref: vfjyybsxvbybnqspejnp
+Estado comprobado: ACTIVE_HEALTHY
+Region: us-east-1
+API URL: https://vfjyybsxvbybnqspejnp.supabase.co
+Clave publica: sb_publishable_5lh-RsUVbkKjmScBoNjQpQ_p7KO78Jo
+
+COMO ASEGURAR QUE NETLIFY USA ESTE MISMO SUPABASE
+En el panel de Netlify, dentro del sitio correcto, abre:
+Site configuration > Environment variables
+Crea estas dos variables EXACTAMENTE:
+
+VITE_SUPABASE_URL
+https://vfjyybsxvbybnqspejnp.supabase.co
+
+VITE_SUPABASE_PUBLISHABLE_KEY
+sb_publishable_5lh-RsUVbkKjmScBoNjQpQ_p7KO78Jo
+
+El valor del Project ref dentro de la URL debe ser exactamente:
+vfjyybsxvbybnqspejnp
+
+IMPORTANTE SOBRE CUENTAS DIFERENTES
+No es necesario que Netlify y Supabase pertenezcan al mismo correo o cuenta.
+La URL y la clave publica seleccionan el proyecto de Supabase al que se conecta el frontend.
+Cualquier sitio Netlify que compile esta aplicacion con estas dos variables se conectara
+al mismo proyecto Supabase verificado arriba.
+
+DESPLIEGUE MANUAL SIN GITHUB
+1. Descomprime El-Menol-Barber-Shop-Sin-GitHub.zip.
+2. Abre la carpeta el-menol-barber-shop.
+3. En Windows, ejecuta preparar-netlify.bat.
+4. Si npm termina sin errores, se creara dist/.
+5. Entra a https://app.netlify.com/drop desde la cuenta Netlify donde quieres publicar.
+6. Arrastra la carpeta dist (no la carpeta src ni la carpeta raiz del proyecto).
+7. Si en el futuro compilas desde Netlify, configura las dos variables anteriores en Environment variables.
+
+CONFIGURACION DE AUTH DESPUES DE PUBLICAR
+En Supabase Dashboard > Authentication > URL Configuration:
+- Site URL: pega el dominio principal que Netlify asigne al sitio.
+- Redirect URLs: agrega https://TU-SITIO.netlify.app/**
+Sustituye TU-SITIO por el subdominio real asignado por Netlify.
+
+SEGURIDAD
+La clave sb_publishable_ es una clave publica para frontend; no es una service_role ni una
+sb_secret. No pongas claves secretas en .env del frontend ni en Netlify.
+Las tablas expuestas tienen RLS activado. Los visitantes pueden reservar sin cuenta,
+pero no pueden consultar los nombres ni telefonos de los clientes.
