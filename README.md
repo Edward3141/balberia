@@ -1,5 +1,6 @@
 # El Menol Barber Shop
 
+<<<<<<< HEAD
 Aplicación web React + Vite que conserva el diseño negro/dorado original y añade reservas públicas, panel privado con Supabase Auth y un asistente de preguntas frecuentes.
 
 ## Lo que incluye
@@ -90,3 +91,29 @@ El archivo `.env` de esta carpeta ya contiene esos valores para compilar localme
 Se conserva el flujo visual negro/dorado y las secciones originales de Agenda, Bot/Avisos (simulador), Precios y Ajustes, además del flujo público de reservas. Se sustituyó únicamente el acceso local inseguro de usuario/contraseña por Supabase Auth y se retiraron los datos de citas ficticias y los mensajes que aparentaban ser notificaciones reales de WhatsApp. El monitor y las respuestas de prueba del bot siguen siendo una simulación identificada como tal.
 
 Para el resumen de comprobaciones reales de Supabase y las limitaciones de compilación, consulta `TEST_STATUS.md`.
+=======
+Proyecto de reservas y administración para barbería, desarrollado con React, Vite y Supabase.
+
+Propietario: Edward Tejada.
+
+## Estado de publicación
+
+Este repositorio todavía no contiene el código completo de la aplicación. No está listo para conectarlo a Netlify ni para recibir reservas reales. El paquete fuente completo se encuentra preparado por separado; falta incorporarlo a este repositorio y ejecutar una compilación de producción antes de publicar.
+
+## Tecnologías previstas
+
+- React 18 y Vite
+- Supabase Auth y PostgreSQL con Row Level Security
+- Netlify para alojamiento estático
+
+No publiques claves privadas de Supabase. La aplicación web solo debe utilizar la clave publishable.
+
+## Próximos pasos técnicos
+
+1. Incorporar el contenido del paquete fuente a la raíz del repositorio.
+2. Instalar dependencias y ejecutar `npm test` y `npm run build`.
+3. Conectar el repositorio a Netlify con el comando `npm run build` y directorio `dist`.
+4. Configurar `VITE_SUPABASE_URL` y `VITE_SUPABASE_PUBLISHABLE_KEY` en Netlify.
+5. Configurar las URL de redirección de Supabase Auth con el dominio final de Netlify.
+6. Probar reservas públicas y acceso de propietario antes de anunciar el sitio.
+>>>>>>> origin/main
